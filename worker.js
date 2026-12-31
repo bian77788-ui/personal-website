@@ -90,7 +90,30 @@ body.site{width:auto;max-width:none;margin:0;padding:0;background:#f5f6f8;color:
 .site .tools[hidden],.site .restore[hidden],.site .art [hidden],.site .controls[hidden]{display:none}
 @media(min-width:1050px){.design.open .cover,.design.open .archive{width:calc(100% - 375px);--pad:3vw}.design.open .art{width:min(37vw,75vh)}.design.open .hero h1{max-width:32vw}.design.open .hero p,.design.open .hero small{max-width:30vw}}
 @media(max-width:760px){.site .hero h1,.site .hero p,.site .hero small{max-width:88vw}.site .art img{height:100%;max-height:45svh;width:86vw}.site .brand img{width:36px;height:32px}.site .brand span{max-width:24vw;line-height:1.25}.site .menu{gap:10px}.site .hero{margin-top:2vh}.site .hero p{line-height:1.4}.site .hero small{font-size:10px}.site .tools{right:3.5vw}.site .art.custom{bottom:11%}}
-</style>
+body.site{background:white;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
+.site .cover{height:94svh;min-height:600px;max-height:1100px;display:block;padding:0;background:linear-gradient(180deg,white,color-mix(in srgb,var(--bg) 44%,white));isolation:isolate}
+.site .top{position:fixed;top:0;left:0;right:0;padding:0 max(6vw,calc((100vw - 1080px)/2));height:58px;backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px);background:#f7f7f9d9;z-index:6;border-bottom:1px solid #08080808}
+.site .brand{font-size:14px;letter-spacing:0;gap:9px}.site .brand svg{width:29px;height:28px;color:#19191c}.site .brand span{font-size:14px;font-weight:550}.site .menu{font-size:14px;gap:38px}.site .menu button:last-child{border:0;padding:0}
+.site .hero{position:absolute;top:calc(58px + 9%);left:0;width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;z-index:2;margin:0}
+.site .hero h1{margin:0 auto 14px;max-width:90%;font-size:min(11vw,16vh,158px);font-weight:600;letter-spacing:-.074em;line-height:1.06}
+.site .hero h1 i{font:inherit;letter-spacing:inherit}.site .hero small{font:500 13px/1.4 inherit;letter-spacing:.08em;margin:0 0 15px}.site .hero small:before,.site .hero small:empty,.site .foot{display:none}
+.site .hero p{color:#737377;font-size:clamp(19px,2.05vw,34px);letter-spacing:.02em;line-height:1.45;font-weight:450;max-width:85%}
+.site .view,.site .view:hover{background:transparent;color:#06c;padding:7px 12px;margin:12px 0 0;gap:8px;font-size:18px}.site .view:hover{text-decoration:underline}.site .view b{font-size:26px}
+.site .art,.design.open .art{width:100%;height:47%;position:absolute;inset:auto 0 0;transform:none;display:flex;justify-content:center;align-items:end;pointer-events:none}
+.site .art:after{display:none}.site .art canvas{margin:0;width:100%;height:100%;display:block;transform-origin:bottom;transition:transform .9s ease-out}
+.site .art.custom{bottom:1%;height:44%}.site .art img{max-height:100%;width:95%;height:100%;object-fit:contain}
+.gallery4,.site .archive{width:min(94%,1300px);margin:0 auto}.gallery4{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:26px 0 0}
+.site .story{position:relative;min-height:370px;overflow:hidden;text-align:center;isolation:isolate;background:#f6f5f2;border-radius:26px;padding:40px 4%;display:flex;flex-direction:column;align-items:center;color:#1d1d1f}
+.site .story:first-child{grid-column:1/-1;text-align:left;justify-content:center;align-items:start;padding-left:7%;min-height:clamp(350px,32vw,525px)}
+.visual{position:absolute;inset:auto 0 0;height:55%;z-index:-1;transition:transform .75s}.story:first-child .visual{inset:auto -3% 0 auto;width:70%;height:83%;mask-image:linear-gradient(90deg,transparent,#000 28%)}
+.story .visual canvas,.story .visual img{display:block;width:100%;height:100%;object-fit:cover;margin:0}.story:hover .visual{transform:scale(1.035)}.story:first-child .intro{max-width:43%}.story:first-child.pictured .visual{height:100%;width:59%;right:0}
+.intro strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:clamp(30px,3.8vw,64px);line-height:1.25;letter-spacing:-.04em;margin:16px 0}.intro span{color:#06c;font-size:17px}
+.site .archive{padding:72px 4% 40px;min-height:55vh;scroll-margin-top:56px}.site .archive h2{font:600 40px/1.2 inherit;letter-spacing:-.04em;font-family:inherit;font-weight:600;font-size:40px}.site .archive nav{gap:8px}.site .archive nav button{background:#f5f5f7}.site .archive nav button.on{background:#1d1d1f}
+.site .line b{font-weight:500}.site button.line{border-color:#e8e8ed}.site main>button{font-size:17px;color:#06c}.site article{padding:0 5vw 12vh}.site article p{line-height:1.94;color:#303033}
+.base4{border-top:1px solid #ddd;padding:30px 0;display:flex;justify-content:space-between;align-items:center;margin:0 auto;width:86%;font-size:14px}
+.design.open .top{position:absolute;padding:0 5%}.design .cover{min-height:620px}.design .tools{z-index:12}
+@media(max-width:760px){.site .top{height:52px;padding:0 5%}.site .menu{gap:16px;font-size:13px}.site .brand{gap:5px}.site .brand span{font-size:12px}.site .cover{height:83svh;min-height:540px}.site .hero{top:24%}.site .hero h1{font-size:min(19vw,11vh)}.site .hero p{font-size:18px}.site .view{font-size:16px}.site .art{height:40%}.site .art.custom{height:37%}.site .art canvas{width:133%;max-width:none;flex-shrink:0}.gallery4{display:block;padding-top:14px}.site .story,.site .story:first-child{width:100%;min-height:345px;margin-bottom:12px;border-radius:19px;align-items:center;justify-content:start;text-align:center;padding:28px 4%}.story:first-child .visual,.story:first-child.pictured .visual{width:100%;height:50%;right:0;mask-image:none}.story:first-child .intro{max-width:100%}.site .archive{padding:34px 3%}.site .archive h2{font-size:32px}.site .archive nav{gap:5px}.site .archive nav button{font-size:13px;padding:5px 10px}.intro strong{margin:7px 0;font-size:28px}}
+.site .pair .story{grid-column:1/-1}</style>
 <header><strong>何滨锜</strong><small id="mark">HEBINQI.COM</small></header><div id="msg" role="status"></div><main></main><footer><small>© BINQI HE</small></footer>
 <script>
 const own=location.pathname.startsWith('/admin'),root=document.querySelector('main'),msg=document.querySelector('#msg'),kinds=['随笔','作品','碎片','相册','轨迹','关于']
@@ -114,40 +137,57 @@ function login(){
  reset();key='';document.querySelector('#mark').textContent='STUDIO / 01';let f=el('form');el('h2','编辑室',f);let a=el('input','',f);a.type='password';a.placeholder='管理员密钥';a.autocomplete='current-password';el('button','进入后台 →',f).className='on';btn('试用外观编辑器',()=>designer(true));f.onsubmit=e=>{e.preventDefault();key=a.value.trim();list()}
 }
 let figure=0
-function sculpture(canvas,mode){
- const {sin,cos,sqrt,PI,min,max,ceil,floor}=Math,N=canvas.width=canvas.height=innerWidth<700?620:880,ctx=canvas.getContext('2d'),img=ctx.createImageData(N,N),buf=img.data,z=new Float32Array(N*N),pts=[]
- let x0=10,x1=-10,y0=10,y1=-10,r=[.69,.64,.52][mode]
- for(let i=0;i<N*3;i++){
-  const a=2*PI*i/(N*3),s=2+.8*cos(3*a)
-  let x=s*cos(2*a),y=s*sin(2*a),h=1.12*sin(3*a)
-  if(mode===1){x=2.05*sin(a);y=1.54*sin(2*a);h=1.06*cos(a)}
-  if(mode===2){x=(2+.6*sin(5*a))*cos(a);y=(2+.6*sin(5*a))*sin(a);h=1.17*cos(5*a)}
-  const t=[-.36,-.63,.19][mode],u=x*cos(t)-y*sin(t),v=x*sin(t)+y*cos(t)
-  x=u;y=v*.89-h*.456;h=v*.456+h*.89
-  pts.push([x,y,h]);x0=min(x0,x);x1=max(x1,x);y0=min(y0,y);y1=max(y1,y)
+function glass(cv,mode){
+ const W=cv.width=innerWidth<720?1050:2250,H=cv.height=710,ctx=cv.getContext('2d'),{sin,cos,exp,PI}=Math
+ const img=ctx.createImageData(W,H),data=img.data
+ let seed=137,rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)-.5
+ for(let i=0;i<W;i++){
+ let x=i/W,u=mode===1?1-x:x, a=.58-.19*cos(5.9*u-1.34)-.075*u,
+ b=.63-.47*u+.17*sin(5.6*u-.9),c=.91-.55*u+.078*sin(6.8*u+.85),d=.94-.36*u-.12*sin(7*u-.25)
+ const arcs=mode===2?[a,b+.07,c-.16]:[a,b,d,c]
+ for(let l=0;l<arcs.length;l++){
+ let top=arcs[l],cross=arcs[(l+arcs.length-1)%arcs.length]-top
+ let tone=x*8+1.7*l,glow=.5+.5*cos(tone),width=.018+.055*glow
+ for(let j=Math.max(0,Math.floor(top*H));j<H;j++){
+ let y=j/H-top;if(y<0)continue
+ let p=y/width,light=exp(-p*1.9),shine=exp(-((p-.37)**2)*22),rim=exp(-((p-.095)**2)*200)
+ let streak=exp(-(((y-cross)*11)**2)),t=cos(tone+5*y),n=rand()*4
+ let v=232+9*sin(10*y+tone*.62)-40*light+48*rim+26*shine-14*streak+11*cos(p*13)*light+n
+ let warm=(9+21*shine+15*light)*t,blue=6+13*sin(10*u+2*l+6*p)*light
+ let idx=4*(j*W+i),alpha=.86-.21*Math.min(1,y*3),old=data[idx+3]/255*(1-alpha)
+ if(y<.0025)v+=22
+ data[idx]=(old*data[idx]+alpha*(v+warm))/(alpha+old)
+ data[idx+1]=(old*data[idx+1]+alpha*(v+2+3*sin(tone+12*p)*light))/(alpha+old)
+ data[idx+2]=(old*data[idx+2]+alpha*(v+blue-warm*.55))/(alpha+old)
+ data[idx+3]=255*(alpha+old)
  }
- let k=N*.89/(max(x1-x0,y1-y0)+2*r),radius=k*r
- for(let [x,y,h] of pts){
-  let X=N/2+k*(x-(x0+x1)/2),Y=N/2+k*(y-(y0+y1)/2),base=N+h*k
-  for(let j=ceil(Y-radius);j<=Y+radius;j++){
-   let q=radius*radius-(j-Y)**2,d=sqrt(q),end=X+d
-   for(let i=ceil(X-d),idx=j*N+i;i<=end;i++,idx++){
-    let val=base+sqrt(q-(i-X)**2);if(val>z[idx])z[idx]=val
-   }
-  }
  }
- const stops=[[0,4,10,40],[.11,7,27,109],[.27,23,65,230],[.43,68,123,255],[.51,161,205,255],[.535,250,254,255],[.55,79,134,254],[.68,10,45,208],[.78,3,11,63],[.81,131,169,255],[.86,235,252,255],[1,42,74,223]]
- for(let n=N;n<N*N-N;n++)if(z[n]){
-  let a=(z[n-1]-z[n+1])*.5,b=(z[n-N]-z[n+N])*.5,c=1/sqrt(1+a*a+b*b);a*=c;b*=c
-  let X=2*a*c,Y=2*b*c,Z=2*c*c-1,v=max(0,min(1,.46-.31*Y+.14*X+.18*Z+.09*sin(5*X+3*Y+Z)))
-  let j=1;while(stops[j][0]<v)j++
-  let A=stops[j-1],B=stops[j],f=(v-A[0])/(B[0]-A[0]),ao=1
-  for(let step of [6,22,53,96])if(z[n-step*N]-z[n]>step*1.6)ao*=.83
-  let rim=70*(1-c)**4,lit=.81+.17*c-.1*b+.12*(z[n]-N)/N
-  for(let l=0;l<3;l++)buf[4*n+l]=((A[l+1]*(1-f)+B[l+1]*f)*lit+rim)*ao
-  buf[4*n+3]=255
  }
  ctx.putImageData(img,0,0)
+}
+function paper(panel){
+ const canvas=el('canvas','',panel),g=canvas.getContext('2d')
+ canvas.width=1400;canvas.height=680
+ for(let j=0;j<56;j++){
+ let v=j/55,y=170+v*320
+ g.beginPath();g.moveTo(0,y+118);g.bezierCurveTo(520,y+70+v*140,580,y-280+v*350,1000,y-65-v*140);g.bezierCurveTo(1200,y+44-v*300,1330,y+30-v*235,1450,y+26-v*215);g.lineTo(1450,750);g.lineTo(0,750);g.closePath()
+ let fill=g.createLinearGradient(0,0,1400,0);['#d5cfc6','#fffdf7','#e7e3db','#b6ada0','#faf9f6','#f6f5f0','#c5bfb6'].forEach((c,i)=>fill.addColorStop(i/6,c))
+ g.shadowColor='#493a2a55';g.shadowBlur=10;g.shadowOffsetY=-3;g.fillStyle=fill;g.fill();g.shadowBlur=0;g.strokeStyle='#ffffffdf';g.lineWidth=2;g.stroke()
+ }
+}
+function highlights(rows,target){
+ if(!rows.length)return
+ let group=document.createElement('div');group.className='gallery4';target.before(group)
+ let selected=[];for(let r of rows)if(!selected.some(a=>a.kind===r.kind)&&selected.length<3)selected.push(r)
+ if(selected.length===2)group.classList.add('pair')
+ for(let x of selected){
+ let card=btn('',async()=>read(await api(x.id)),group,'story')
+ let art=el('div','',card);art.className='visual';paper(art)
+ let info=el('div','',card);info.className='intro'
+ el('small',x.kind+'　/　'+x.modified.slice(0,10),info)
+ el('strong',x.title,info);el('span','阅读全文  ›',info)
+ api(x.id).then(n=>{if(n.photo){art.replaceChildren();el('img','',art).src=n.photo;card.classList.add('pictured')}}).catch(()=>{})
+ }
 }
 const defaults={brand:'何滨锜',name:'Binqi He',tag:'PERSONAL ARCHIVE　/　2026 —',desc:'随笔、作品与生活碎片',ink:'#1846ed',font:'classic',paper:'fog',logo:'',image:'',shape:0,size:100,readSize:18,rev:''}
 async function appearance(data){
@@ -166,7 +206,7 @@ function applyStyle(s,shell){
  image.hidden=!s.image;get('canvas').hidden=!!s.image;get('.controls').hidden=!!s.image;art.classList.toggle('custom',!!s.image)
  if(s.image&&image.getAttribute('src')!==s.image)image.src=s.image
  image.style.transform='scale('+s.size/100+')'
- get('.hero small').textContent=s.tag;get('.hero p').textContent=s.desc
+ get('.hero small').textContent=s.tag===defaults.tag?'':s.tag;get('.hero p').textContent=s.desc
  let split=s.name.lastIndexOf(' ')
  h.textContent=split>0?s.name.slice(0,split+1):s.name
  if(split>0)el('i',s.name.slice(split+1),h)
@@ -222,13 +262,13 @@ async function designer(trial=false){
  update(k,url);note.textContent='已载入预览'
  }catch(err){note.textContent=err.message}finally{busy=false;f.value=''}
  }
- btn(k==='logo'?'恢复 BQ 标识':'恢复立体雕塑',()=>{update(k,'');note.textContent=''},panel)
+ btn(k==='logo'?'恢复 BQ 标识':'恢复玻璃光影',()=>{update(k,'');note.textContent=''},panel)
  }
  upload('logo','左上角 Logo','建议用透明底方形 PNG。支持 PNG、JPEG、WebP。')
  upload('image','首页主视觉','可以再上传同一个 Logo 放大展示，也可换成照片。图片会压缩。')
  btn('用左上角 Logo 作主视觉',()=>s.logo?update('image',s.logo):alert('请先上传 Logo'),panel)
  field('size','主图大小',{70:'小',85:'中',100:'大'})
- field('shape','默认雕塑（无主图时）',{0:'结 · Knot',1:'环 · Loop',2:'花 · Bloom'})
+ field('shape','玻璃曲线（无主图时）',{0:'晨光',1:'镜像',2:'薄雾'})
  el('hr','',panel);el('h3','文字与版式',panel)
  field('brand','标识旁文字',null,12);field('name','首页大标题',null,25);field('tag','上方小标题',null,50);field('desc','一句介绍',null,50)
  field('font','字体',{classic:'经典混排',sans:'现代无衬线',book:'书刊衬线'})
@@ -252,34 +292,30 @@ async function designer(trial=false){
 function landing(s){
  document.body.classList.add('site')
  let shell=el('section');shell.className='cover'
- shell.innerHTML='<div class="top"><div class="brand"><svg viewBox="0 0 48 40" fill="currentColor"><path fill-rule="evenodd" d="M2 3H18C32 3 32 17 25 19C35 23 29 37 18 37H2ZM10 10V16H17Q23 13 17 10ZM10 23V30H18Q25 26 18 23Z"/><path d="M29 8Q46 7 46 22Q45 32 40 33L46 39H36L29 30Q42 24 32 16Z"/></svg></div><div class="menu"></div></div><div class="hero"><small>PERSONAL ARCHIVE　/　2026 —</small><h1>Binqi <i>He</i></h1><p>随笔、作品与生活碎片</p><button class="view">浏览目录 <b>↓</b></button></div><div class="art"><canvas aria-label="蓝色立体雕塑，点击切换"></canvas></div><div class="foot"><small>HEBINQI.COM</small><div class="controls"><small></small></div></div>'
+ shell.innerHTML='<div class="top"><div class="brand"><svg viewBox="0 0 48 40" fill="currentColor"><path fill-rule="evenodd" d="M2 3H18C32 3 32 17 25 19C35 23 29 37 18 37H2ZM10 10V16H17Q23 13 17 10ZM10 23V30H18Q25 26 18 23Z"/><path d="M29 8Q46 7 46 22Q45 32 40 33L46 39H36L29 30Q42 24 32 16Z"/></svg></div><div class="menu"></div></div><div class="hero"><small>PERSONAL ARCHIVE　/　2026 —</small><h1>Binqi <i>He</i></h1><p>随笔、作品与生活碎片</p><button class="view">浏览目录 <b>›</b></button></div><div class="art"><canvas aria-label="柔光玻璃"></canvas></div><div class="foot"><small>HEBINQI.COM</small><div class="controls"><small></small></div></div>'
  const find=s=>shell.querySelector(s),cv=find('canvas'),controls=find('.controls')
- function change(d){
- figure=(figure+d+3)%3;sculpture(cv,figure)
- find('.controls small').textContent='0'+(figure+1)+' / 03　'+['KNOT','LOOP','BLOOM'][figure]
- if(!matchMedia('(prefers-reduced-motion: reduce)').matches)cv.animate([{opacity:.45,scale:'.94',rotate:'-6deg'},{opacity:1,scale:'1',rotate:'0deg'}],{duration:580,easing:'ease-out'})
- }
- btn('←',()=>change(-1),controls).setAttribute('aria-label','上一个造型');btn('→',()=>change(1),controls).setAttribute('aria-label','下一个造型');cv.onclick=()=>change(1);shell.changeShape=i=>{figure=i;change(0)};shell.changeShape(s.shape);applyStyle(s,shell)
+ shell.changeShape=i=>glass(cv,i);shell.changeShape(s.shape);applyStyle(s,shell)
  if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
- shell.onpointermove=e=>cv.style.transform='perspective(900px) rotateY('+((e.clientX/innerWidth-.5)*24)+'deg) rotateX('+((.5-e.clientY/innerHeight)*18)+'deg)'
+ shell.onpointermove=e=>cv.style.transform='scale(1.04) translateX('+((e.clientX/innerWidth-.5)*3)+'%)'
  shell.onpointerleave=()=>cv.style.transform=''
  }
- let area=el('section');area.className='archive';el('h2','Index',area)
+ let area=el('section');area.className='archive';el('h2','全部记录',area)
  function jump(t){let a=[...area.querySelectorAll('nav button')].find(b=>b.textContent===t);if(a)a.click();area.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
  find('.view').onclick=()=>jump('全部')
- for(let t of ['随笔','作品','关于'])btn(t,()=>jump(t),find('.menu'))
+ for(let t of ['随笔','作品','相册','关于'])btn(t,()=>jump(t),find('.menu'))
  return area
 }
 async function list(){
  let rows=await api();reset()
  if(own){let bar=flex();el('h2','内容管理',bar);btn('外观',()=>designer(false),bar,'on');btn('退出',login,bar);btn('＋ 新建',()=>edit(),bar,'hot')}
  const target=own?root:landing(await appearance())
+ if(!own){highlights(rows,target);let f=el('div');f.className='base4';el('small','© HEBINQI.COM',f);btn('回到顶部 ↑',()=>scrollTo(0,0),f)}
  let nav=el('nav','',target),search=own?el('input'):null,area=el('div','',target)
  function draw(){
  area.replaceChildren();nav.replaceChildren()
  for(let t of ['全部',...(own?['草稿','公开','私密','回收站']:kinds)])btn(t,()=>{filter=t;draw()},nav,t===filter?'on':'')
  let shown=rows.filter(x=>(filter==='全部'?x.state!=='回收站':x[own?'state':'kind']===filter)&&(!search||x.title.includes(search.value)))
- if(!shown.length)el('p',own?'这里还没有内容。点击「新建」开始写。':(filter==='全部'?(document.querySelector('.art.custom')?'暂无公开记录':'第一期 · 形态研究　／　点击首页的箭头，浏览三件数字雕塑。'):'这个栏目还没有公开记录。'),area).className='empty'
+ if(!shown.length)el('p',own?'这里还没有内容。点击「新建」开始写。':(filter==='全部'?(document.querySelector('.art.custom')?'暂无公开记录':'暂无公开记录'):'这个栏目还没有公开记录。'),area).className='empty'
  for(let x of shown){
  let b=btn('',async()=>{let n=await api(x.id);own?edit(n):read(n)},area,'line')
  el('time',x.modified.slice(0,10),b);el('b',x.title,b);el('small',x.kind+(own?' · '+x.state:' ↗'),b)
