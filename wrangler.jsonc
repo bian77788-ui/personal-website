@@ -1,0 +1,14 @@
+{
+  "name": "personal-website",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hebinqi-content",
+      "database_id": "394cca5f-cbb7-426d-b5d4-d0d20af0a1fa"
+    }
+  ]
+}
